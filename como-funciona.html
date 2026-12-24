@@ -225,17 +225,16 @@ html{scroll-behavior:smooth}
 
 @keyframes dotOn{0%,8%{background:#163B3F;color:#EDDED1;box-shadow:none}12%,20%{background:#ED7F62;color:#163B3F;box-shadow:0 0 0 8px rgba(237,127,98,.2)}26%,100%{background:#EDDED1;color:#163B3F;box-shadow:none}}
 @keyframes fillY{0%{height:0}96%,100%{height:100%}}
-.md{animation:dotOn 9s ease-in-out infinite}
-.mf{animation:fillY 9s linear infinite}
+.md{transition:background .25s,color .25s,box-shadow .25s}.mini li{cursor:default}.mini li.on .md{background:#ED7F62!important;color:#163B3F!important;box-shadow:0 0 0 8px rgba(237,127,98,.2)}.mf{height:0;transition:height .3s ease}
 .st{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}.st:hover{transform:translateY(-6px);box-shadow:0 30px 60px rgba(22,59,63,.14)}
 .vtc li .dot{transition:background .4s,color .4s,box-shadow .4s}
 .vtc li.on .dot{background:#ED7F62!important;color:#163B3F!important;box-shadow:0 0 0 8px rgba(237,127,98,.18)}
 .vtc li.on.op .dot{background:#163B3F!important;color:#ED7F62!important}
 .ex{transition:background .3s,border-color .3s}.ex:hover{border-color:#ED7F62!important}
-.tbl td,.tbl th{padding:18px 20px;border-bottom:1px solid rgba(22,59,63,.12);text-align:left;vertical-align:top;font-size:16px;line-height:1.5}
+.tbl td,.tbl th{padding:14px 18px;border-bottom:1px solid rgba(22,59,63,.12);text-align:left;vertical-align:top;font-size:16px;line-height:1.5}
 .tbl th{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 .tbl tbody tr{transition:background .25s}.tbl tbody tr:hover{background:#F7F1EB}
-@media (max-width:760px){.mini{display:none!important}.vtc>li{gap:12px!important}.vtc .dot{width:44px!important;height:44px!important;font-size:17px!important}.vtc .st{padding:20px!important}.vtc h3{font-size:23px!important}.vtc>span{left:21px!important;top:22px!important}.tbl{min-width:0!important}.tbl td,.tbl th{padding:14px 10px;font-size:14px}.tbl th{font-size:11px}}
+@media (max-width:760px){.mini{display:none!important}.vtc>li{gap:12px!important}.vtc .dot{width:44px!important;height:44px!important;font-size:17px!important}.vtc .st{padding:20px!important}.vtc h3{font-size:17px!important}.vtc p{font-size:14px!important}.vtc>li{padding-bottom:20px!important}.vtc>span{left:21px!important;top:22px!important}.tbl{min-width:0!important}.tbl td,.tbl th{padding:14px 10px;font-size:14px}.tbl th{font-size:11px}.ex{padding:22px!important;border-radius:20px!important}.ex h3{font-size:22px!important}.ex>span{width:40px!important;height:40px!important;margin-bottom:10px!important;font-size:16px!important}.ex p{font-size:15px!important}}
 
 @media (max-width:760px){
  .pa section{padding-top:60px!important;padding-bottom:60px!important}
@@ -265,9 +264,9 @@ html{scroll-behavior:smooth}
 <nav aria-label="Principal" class="dnav" style="flex: 1; display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; font-size: 15px; font-weight: 600">
 <a href="/arrendamiento" style="text-decoration: none">Arrendamiento</a>
 <a href="/investigacion" style="text-decoration: none">Investigación</a>
-<a href="/comision" style="text-decoration: none">Comisión</a>
+<a href="/comision" style="text-decoration: none">Inmobiliarias</a>
 <a href="/como-funciona" aria-current="page" style="text-decoration: none; color: #ED7F62; border-bottom: 2px solid #ED7F62; padding-bottom: 4px">Cómo funciona</a>
-<a href="/#cierre" style="text-decoration: none">Precios</a>
+<a href="/quienes-somos" style="text-decoration: none">Quiénes somos</a>
 </nav>
 <a href="/portal" class="dnav portal" style="text-decoration: none; font-size: 15px; font-weight: 700; padding: 10px 18px; border: 1.5px solid rgba(237,222,209,.4); border-radius: 999px">Acceso inmobiliarias</a>
 <span style="display: flex; align-items: center; gap: 10px">
@@ -283,7 +282,7 @@ html{scroll-behavior:smooth}
 <span class="rv" style="display: block; animation-delay: .2s">Del primer mensaje</span>
 <span class="rv" style="display: block; animation-delay: .35s">al convenio <span style="font-style: italic; font-weight: 500; color: #ED7F62">registrado.</span></span>
 </h1>
-<p class="rv" style="margin: 32px 0 36px; max-width: 580px; font-size: 20px; line-height: 1.55; animation-delay: .55s">Nos pides el servicio, investigamos a quien va a firmar si así lo quieres, redactamos el contrato y el convenio, explicamos todo a las partes en una sesión de firma y presentamos el convenio ante la autoridad. <strong style="color: #fff">Seis pasos, iguales en Querétaro y en Jalisco.</strong></p>
+<p class="rv" style="margin: 32px 0 36px; max-width: 580px; font-size: 20px; line-height: 1.55; animation-delay: .55s">Seis pasos. Tú nos escribes y firmas; del resto nos encargamos nosotros.</p>
 <div class="rv" style="display: flex; gap: 14px; flex-wrap: wrap; animation-delay: .7s">
 <a href="#" data-cotizar class="cta" style="text-decoration: none; background: #ED7F62; color: #163B3F; font-weight: 800; font-size: 17px; padding: 18px 30px; border-radius: 999px">Empezar ahora <span class="arr">→</span></a>
 <a href="#pasos" style="text-decoration: none; font-weight: 800; font-size: 17px; padding: 16px 28px; border: 2px solid rgba(237,222,209,.5); border-radius: 999px">Ver los pasos</a>
@@ -309,102 +308,60 @@ html{scroll-behavior:smooth}
 </div>
 
 <div id="pasos" style="font-family: Manrope, system-ui, sans-serif; color: #163B3F; background: #EDDED1">
-<section style="max-width: 1000px; margin: 0 auto; padding: 120px 40px">
+<section style="max-width: 900px; margin: 0 auto; padding: 90px 40px">
 <p class="sr" style="margin: 0 0 24px; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase"><span style="width: 40px; height: 2px; background: #163B3F"></span>01 · Los seis pasos</p>
-<h2 class="sr" style="margin: 0 0 24px; font-family: Fahkwang, serif; font-weight: 600; font-size: clamp(36px, 5vw, 66px); line-height: 1.05; letter-spacing: -.02em; max-width: 820px; animation-delay: .1s">Qué haces tú y <span class="hl" style="font-style: italic; font-weight: 500">qué hacemos nosotros.</span></h2>
-<ol class="vtc" id="vtc" style="list-style: none; margin: 48px 0 0; padding: 0; position: relative">
-<span aria-hidden="true" style="position: absolute; left: 31px; top: 32px; bottom: 72px; width: 2px; background: rgba(22,59,63,.15)"></span>
-<span id="vtl" aria-hidden="true" style="position: absolute; left: 31px; top: 32px; width: 2px; height: 0; background: #ED7F62"></span>
-<li class="" style="position: relative; display: flex; gap: 28px; min-width: 0; padding: 0 0 40px">
-<span class="dot" style="flex: none; position: relative; z-index: 1; width: 64px; height: 64px; border-radius: 50%; background: #EDDED1; color: #163B3F; border: 2px solid #163B3F; display: flex; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600; box-sizing: border-box">01</span>
-<div class="st sr" style="flex: 1; min-width: 0; background: #fff; border-radius: 26px; padding: 28px 30px; ">
-<h3 style="margin: 0 0 18px; font-family: Fahkwang, serif; font-size: 28px; font-weight: 600">Solicitud</h3>
-<div style="display: flex; gap: 14px; flex-wrap: wrap">
-<div style="flex: 1 1 220px; padding: 16px 18px; border-radius: 16px; background: #F7F1EB"><p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #8A5A4A">Tú</p><p style="margin: 0; font-size: 16px; line-height: 1.5">Nos escribes por WhatsApp o desde el sitio.</p></div>
-<div style="flex: 1.4 1 260px; padding: 16px 18px; border-radius: 16px; background: #163B3F; color: #EDDED1"><p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #ED7F62">Nosotros</p><p style="margin: 0; font-size: 16px; line-height: 1.5">Te cotizamos y te decimos qué documentos hacen falta.</p></div>
-</div>
-
-</div></li>
-<li class="op" style="position: relative; display: flex; gap: 28px; min-width: 0; padding: 0 0 40px">
-<span class="dot" style="flex: none; position: relative; z-index: 1; width: 64px; height: 64px; border-radius: 50%; background: #163B3F; color: #ED7F62; border: 2px dashed #ED7F62; display: flex; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600; box-sizing: border-box">02</span>
-<div class="st sr" style="flex: 1; min-width: 0; background: #fff; border-radius: 26px; padding: 28px 30px; border: 2px dashed rgba(22,59,63,.25)">
-<h3 style="margin: 0 0 18px; font-family: Fahkwang, serif; font-size: 28px; font-weight: 600">Investigación<span style="margin-left: 10px; font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; border: 1px solid currentColor; border-radius: 999px; padding: 3px 9px; vertical-align: middle">Opcional</span></h3>
-<div style="display: flex; gap: 14px; flex-wrap: wrap">
-<div style="flex: 1 1 220px; padding: 16px 18px; border-radius: 16px; background: #F7F1EB"><p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #8A5A4A">Tú</p><p style="margin: 0; font-size: 16px; line-height: 1.5">Nos mandas los documentos de quien va a firmar.</p></div>
-<div style="flex: 1.4 1 260px; padding: 16px 18px; border-radius: 16px; background: #163B3F; color: #EDDED1"><p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #ED7F62">Nosotros</p><p style="margin: 0; font-size: 16px; line-height: 1.5">Te entregamos el reporte en 24 horas hábiles.</p></div>
-</div>
-<p style="margin: 16px 0 0; font-size: 15px"><a href="/investigacion" style="font-weight: 800">Ver investigación de personas →</a></p>
-</div></li>
-<li class="" style="position: relative; display: flex; gap: 28px; min-width: 0; padding: 0 0 40px">
-<span class="dot" style="flex: none; position: relative; z-index: 1; width: 64px; height: 64px; border-radius: 50%; background: #EDDED1; color: #163B3F; border: 2px solid #163B3F; display: flex; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600; box-sizing: border-box">03</span>
-<div class="st sr" style="flex: 1; min-width: 0; background: #fff; border-radius: 26px; padding: 28px 30px; ">
-<h3 style="margin: 0 0 18px; font-family: Fahkwang, serif; font-size: 28px; font-weight: 600">Contrato y convenio</h3>
-<div style="display: flex; gap: 14px; flex-wrap: wrap">
-<div style="flex: 1 1 220px; padding: 16px 18px; border-radius: 16px; background: #F7F1EB"><p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #8A5A4A">Tú</p><p style="margin: 0; font-size: 16px; line-height: 1.5">Nos das los datos de la operación.</p></div>
-<div style="flex: 1.4 1 260px; padding: 16px 18px; border-radius: 16px; background: #163B3F; color: #EDDED1"><p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #ED7F62">Nosotros</p><p style="margin: 0; font-size: 16px; line-height: 1.5">Redactamos el contrato y el convenio a la medida.</p></div>
-</div>
-
-</div></li>
-<li class="" style="position: relative; display: flex; gap: 28px; min-width: 0; padding: 0 0 40px">
-<span class="dot" style="flex: none; position: relative; z-index: 1; width: 64px; height: 64px; border-radius: 50%; background: #EDDED1; color: #163B3F; border: 2px solid #163B3F; display: flex; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600; box-sizing: border-box">04</span>
-<div class="st sr" style="flex: 1; min-width: 0; background: #fff; border-radius: 26px; padding: 28px 30px; ">
-<h3 style="margin: 0 0 18px; font-family: Fahkwang, serif; font-size: 28px; font-weight: 600">Sesión y firmas</h3>
-<div style="display: flex; gap: 14px; flex-wrap: wrap">
-<div style="flex: 1 1 220px; padding: 16px 18px; border-radius: 16px; background: #F7F1EB"><p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #8A5A4A">Tú</p><p style="margin: 0; font-size: 16px; line-height: 1.5">Llevas los originales el día de la firma.</p></div>
-<div style="flex: 1.4 1 260px; padding: 16px 18px; border-radius: 16px; background: #163B3F; color: #EDDED1"><p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #ED7F62">Nosotros</p><p style="margin: 0; font-size: 16px; line-height: 1.5">Con tu documentación completa, agendamos la firma en aproximadamente 3 días hábiles. Explicamos a las partes lo que firman y resolvemos dudas.</p></div>
-</div>
-
-</div></li>
-<li class="" style="position: relative; display: flex; gap: 28px; min-width: 0; padding: 0 0 40px">
-<span class="dot" style="flex: none; position: relative; z-index: 1; width: 64px; height: 64px; border-radius: 50%; background: #EDDED1; color: #163B3F; border: 2px solid #163B3F; display: flex; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600; box-sizing: border-box">05</span>
-<div class="st sr" style="flex: 1; min-width: 0; background: #fff; border-radius: 26px; padding: 28px 30px; ">
-<h3 style="margin: 0 0 18px; font-family: Fahkwang, serif; font-size: 28px; font-weight: 600">Presentación ante la autoridad</h3>
-<div style="display: flex; gap: 14px; flex-wrap: wrap">
-<div style="flex: 1 1 220px; padding: 16px 18px; border-radius: 16px; background: #F7F1EB"><p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #8A5A4A">Tú</p><p style="margin: 0; font-size: 16px; line-height: 1.5">Nada: este paso lo hacemos nosotros.</p></div>
-<div style="flex: 1.4 1 260px; padding: 16px 18px; border-radius: 16px; background: #163B3F; color: #EDDED1"><p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #ED7F62">Nosotros</p><p style="margin: 0; font-size: 16px; line-height: 1.5">Presentamos el convenio para su revisión y sanción. Los tiempos de revisión y registro dependen de la autoridad.</p></div>
-</div>
-
-</div></li>
-<li class="" style="position: relative; display: flex; gap: 28px; min-width: 0; padding: 0 0 40px">
-<span class="dot" style="flex: none; position: relative; z-index: 1; width: 64px; height: 64px; border-radius: 50%; background: #EDDED1; color: #163B3F; border: 2px solid #163B3F; display: flex; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600; box-sizing: border-box">06</span>
-<div class="st sr" style="flex: 1; min-width: 0; background: #fff; border-radius: 26px; padding: 28px 30px; ">
-<h3 style="margin: 0 0 18px; font-family: Fahkwang, serif; font-size: 28px; font-weight: 600">Sancionado y registrado</h3>
-<div style="display: flex; gap: 14px; flex-wrap: wrap">
-<div style="flex: 1 1 220px; padding: 16px 18px; border-radius: 16px; background: #F7F1EB"><p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #8A5A4A">Tú</p><p style="margin: 0; font-size: 16px; line-height: 1.5">Recibes tu contrato y tu convenio.</p></div>
-<div style="flex: 1.4 1 260px; padding: 16px 18px; border-radius: 16px; background: #163B3F; color: #EDDED1"><p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #ED7F62">Nosotros</p><p style="margin: 0; font-size: 16px; line-height: 1.5">Desde aquí el convenio tiene carácter de sentencia y se exige ante un juez sin juicio previo.</p></div>
-</div>
-
-</div></li>
+<h2 class="sr" style="margin: 0 0 24px; font-family: Fahkwang, serif; font-weight: 600; font-size: clamp(36px, 5vw, 66px); line-height: 1.05; letter-spacing: -.02em; max-width: 820px; animation-delay: .1s">Tú firmas. <span class="hl" style="font-style: italic; font-weight: 500">Lo demás es nuestro.</span></h2>
+<ol class="vtc" id="vtc" style="list-style: none; margin: 36px 0 0; padding: 0; position: relative">
+<span aria-hidden="true" style="position: absolute; left: 27px; top: 28px; bottom: 54px; width: 2px; background: rgba(22,59,63,.15)"></span>
+<span id="vtl" aria-hidden="true" style="position: absolute; left: 27px; top: 28px; width: 2px; height: 0; background: #ED7F62"></span>
+<li class="" style="position: relative; display: flex; gap: 22px; align-items: center; min-width: 0; padding: 0 0 26px">
+<span class="dot" style="flex: none; position: relative; z-index: 1; width: 56px; height: 56px; border-radius: 50%; background: #EDDED1; color: #163B3F; border: 2px solid #163B3F; display: flex; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 20px; font-weight: 600; box-sizing: border-box">01</span>
+<div style="min-width: 0"><h3 style="margin: 0 0 2px; font-size: 20px; font-weight: 800">Solicitud</h3><p style="margin: 0; font-size: 16px; line-height: 1.45">Nos escribes y te cotizamos.</p></div></li>
+<li class="op" style="position: relative; display: flex; gap: 22px; align-items: center; min-width: 0; padding: 0 0 26px">
+<span class="dot" style="flex: none; position: relative; z-index: 1; width: 56px; height: 56px; border-radius: 50%; background: #163B3F; color: #ED7F62; border: 2px dashed #ED7F62; display: flex; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 20px; font-weight: 600; box-sizing: border-box">02</span>
+<div style="min-width: 0"><h3 style="margin: 0 0 2px; font-size: 20px; font-weight: 800">Investigación<span style="margin-left: 8px; font-size: 10px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; border: 1px solid currentColor; border-radius: 999px; padding: 2px 8px; vertical-align: middle">Opcional</span></h3><p style="margin: 0; font-size: 16px; line-height: 1.45">Reporte de quien va a firmar en 24 horas hábiles.</p></div></li>
+<li class="" style="position: relative; display: flex; gap: 22px; align-items: center; min-width: 0; padding: 0 0 26px">
+<span class="dot" style="flex: none; position: relative; z-index: 1; width: 56px; height: 56px; border-radius: 50%; background: #EDDED1; color: #163B3F; border: 2px solid #163B3F; display: flex; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 20px; font-weight: 600; box-sizing: border-box">03</span>
+<div style="min-width: 0"><h3 style="margin: 0 0 2px; font-size: 20px; font-weight: 800">Contrato y convenio</h3><p style="margin: 0; font-size: 16px; line-height: 1.45">Los redactamos a la medida de tu operación.</p></div></li>
+<li class="" style="position: relative; display: flex; gap: 22px; align-items: center; min-width: 0; padding: 0 0 26px">
+<span class="dot" style="flex: none; position: relative; z-index: 1; width: 56px; height: 56px; border-radius: 50%; background: #EDDED1; color: #163B3F; border: 2px solid #163B3F; display: flex; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 20px; font-weight: 600; box-sizing: border-box">04</span>
+<div style="min-width: 0"><h3 style="margin: 0 0 2px; font-size: 20px; font-weight: 800">Sesión y firmas</h3><p style="margin: 0; font-size: 16px; line-height: 1.45">En aproximadamente 3 días hábiles con tu documentación.</p></div></li>
+<li class="" style="position: relative; display: flex; gap: 22px; align-items: center; min-width: 0; padding: 0 0 26px">
+<span class="dot" style="flex: none; position: relative; z-index: 1; width: 56px; height: 56px; border-radius: 50%; background: #EDDED1; color: #163B3F; border: 2px solid #163B3F; display: flex; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 20px; font-weight: 600; box-sizing: border-box">05</span>
+<div style="min-width: 0"><h3 style="margin: 0 0 2px; font-size: 20px; font-weight: 800">Ante la autoridad</h3><p style="margin: 0; font-size: 16px; line-height: 1.45">Presentamos el convenio para su revisión y sanción.</p></div></li>
+<li class="" style="position: relative; display: flex; gap: 22px; align-items: center; min-width: 0; padding: 0 0 26px">
+<span class="dot" style="flex: none; position: relative; z-index: 1; width: 56px; height: 56px; border-radius: 50%; background: #EDDED1; color: #163B3F; border: 2px solid #163B3F; display: flex; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 20px; font-weight: 600; box-sizing: border-box">06</span>
+<div style="min-width: 0"><h3 style="margin: 0 0 2px; font-size: 20px; font-weight: 800">Sancionado y registrado</h3><p style="margin: 0; font-size: 16px; line-height: 1.45">Ya tiene carácter de sentencia.</p></div></li>
 </ol>
 </section>
 </div>
 
 <div style="font-family: Manrope, system-ui, sans-serif; color: #EDDED1; background: #163B3F">
-<section style="max-width: 1200px; margin: 0 auto; padding: 120px 40px">
+<section style="max-width: 1200px; margin: 0 auto; padding: 90px 40px">
 <p class="sr" style="margin: 0 0 24px; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase"><span style="width: 40px; height: 2px; background: #ED7F62"></span>02 · Si alguien incumple</p>
-<h2 class="sr" style="margin: 0 0 24px; font-family: Fahkwang, serif; font-weight: 600; font-size: clamp(36px, 5vw, 66px); line-height: 1.05; letter-spacing: -.02em; max-width: 900px; animation-delay: .1s">Dos salidas. <span style="font-style: italic; font-weight: 500; color: #ED7F62">Ninguna con juicio previo.</span></h2>
-<p class="sr" style="margin: 0 0 48px; font-size: 19px; line-height: 1.55; max-width: 640px; animation-delay: .2s">Este paso solo ocurre si alguien no cumple lo que firmó.</p>
+<h2 class="sr" style="margin: 0 0 24px; font-family: Fahkwang, serif; font-weight: 600; font-size: clamp(36px, 5vw, 66px); line-height: 1.05; letter-spacing: -.02em; max-width: 900px; margin-bottom: 36px; animation-delay: .1s">Dos salidas. <span style="font-style: italic; font-weight: 500; color: #ED7F62">Ninguna con juicio previo.</span></h2>
+
 <div style="display: flex; gap: 20px; flex-wrap: wrap">
 <div class="ex sr" style="animation-delay: .25s; flex: 1 1 400px; border-radius: 28px; padding: 34px; border: 2px dashed rgba(215,251,253,.35)">
 <span style="display: inline-flex; width: 56px; height: 56px; border-radius: 50%; background: #D7FBFD; color: #163B3F; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 20px; font-weight: 600; margin-bottom: 18px">A</span>
 <h3 style="margin: 0 0 10px; font-family: Fahkwang, serif; font-size: 30px; font-weight: 600">Mediar el conflicto</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.55">Las partes se sientan a acordar el pago de lo adeudado o la entrega del inmueble.</p></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">Las partes acuerdan el pago o la entrega del inmueble.</p></div>
 <div class="ex sr" style="animation-delay: .35s; flex: 1 1 400px; border-radius: 28px; padding: 34px; border: 2px dashed rgba(237,127,98,.45)">
 <span style="display: inline-flex; width: 56px; height: 56px; border-radius: 50%; background: #ED7F62; color: #163B3F; align-items: center; justify-content: center; font-family: Fahkwang, serif; font-size: 20px; font-weight: 600; margin-bottom: 18px">B</span>
 <h3 style="margin: 0 0 10px; font-family: Fahkwang, serif; font-size: 30px; font-weight: 600">Ir directo al juez</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.55">Se pide la ejecución del convenio ya sancionado y registrado, en los términos que las partes pactaron desde la firma. La Ley General de Mecanismos Alternativos permite ejecutarlo también en otro estado.</p></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">Se pide la ejecución del convenio en los términos pactados desde la firma. También se puede ejecutar en otro estado.</p></div>
 </div>
 </section>
 </div>
 
 <div style="font-family: Manrope, system-ui, sans-serif; color: #163B3F; background: #fff">
-<section style="max-width: 1200px; margin: 0 auto; padding: 120px 40px">
+<section style="max-width: 1100px; margin: 0 auto; padding: 90px 40px">
 <p class="sr" style="margin: 0 0 24px; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase"><span style="width: 40px; height: 2px; background: #163B3F"></span>03 · Querétaro y Jalisco</p>
 <h2 class="sr" style="margin: 0 0 24px; font-family: Fahkwang, serif; font-weight: 600; font-size: clamp(36px, 5vw, 66px); line-height: 1.05; letter-spacing: -.02em; max-width: 900px; animation-delay: .1s">El mismo servicio. <span class="hl" style="font-style: italic; font-weight: 500">Solo cambia la autoridad.</span></h2>
-<div class="sr" style="animation-delay: .2s; margin-top: 40px; overflow-x: auto; border-radius: 24px; border: 1px solid rgba(22,59,63,.12)">
-<table class="tbl" style="width: 100%; border-collapse: collapse; min-width: 560px">
+<div class="sr" style="animation-delay: .2s; margin-top: 28px; overflow-x: auto; border-radius: 24px; border: 1px solid rgba(22,59,63,.12)">
+<table class="tbl" style="width: 100%; border-collapse: collapse; min-width: 0">
 <thead style="background: #163B3F; color: #EDDED1"><tr><th scope="col"><span class="sr-only" style="position: absolute; left: -9999px">Dato</span></th><th scope="col" style="color: #ED7F62">Querétaro</th><th scope="col" style="color: #ED7F62">Jalisco</th></tr></thead>
-<tbody><tr><th scope="row" style="font-size: 13px; width: 26%">Autoridad que certifica</th><td>Centro de Justicia Alternativa del Poder Judicial del Estado de Querétaro</td><td>Instituto de Justicia Alternativa del Estado de Jalisco</td></tr><tr><th scope="row" style="font-size: 13px; width: 26%">Certificación</th><td>PJQRO-MASCPRIV-002</td><td>00457</td></tr><tr><th scope="row" style="font-size: 13px; width: 26%">Vigente hasta</th><td>1 de julio de 2031</td><td>9 de julio de 2031</td></tr><tr><th scope="row" style="font-size: 13px; width: 26%">Ante quién se presenta el convenio</th><td>Centro de Justicia Alternativa del Poder Judicial del Estado de Querétaro</td><td>Instituto de Justicia Alternativa del Estado de Jalisco</td></tr><tr><th scope="row" style="font-size: 13px; width: 26%">Cobertura</th><td>Todo el estado de Querétaro</td><td>Todo el estado de Jalisco</td></tr><tr><th scope="row" style="font-size: 13px; width: 26%">Oficina</th><td><a href="https://maps.app.goo.gl/fzw3jXQBy4ZVxCoB9" target="_blank" rel="noopener">Juriquilla, Querétaro ↗</a></td><td><a href="https://maps.app.goo.gl/j9TQDA5UUDb8Quov9" target="_blank" rel="noopener">Col. Americana, Guadalajara ↗</a></td></tr></tbody></table>
+<tbody><tr><th scope="row" style="font-size: 13px; width: 26%">Autoridad</th><td>Centro de Justicia Alternativa del Poder Judicial</td><td>Instituto de Justicia Alternativa</td></tr><tr><th scope="row" style="font-size: 13px; width: 26%">Certificación</th><td>PJQRO-MASCPRIV-002</td><td>00457</td></tr><tr><th scope="row" style="font-size: 13px; width: 26%">Vigente hasta</th><td>1 de julio de 2031</td><td>9 de julio de 2031</td></tr><tr><th scope="row" style="font-size: 13px; width: 26%">Oficina</th><td><a href="https://maps.app.goo.gl/fzw3jXQBy4ZVxCoB9" target="_blank" rel="noopener">Juriquilla, Querétaro ↗</a></td><td><a href="https://maps.app.goo.gl/j9TQDA5UUDb8Quov9" target="_blank" rel="noopener">Col. Americana, Guadalajara ↗</a></td></tr></tbody></table>
 </div>
 </section>
 </div>
@@ -492,7 +449,7 @@ html{scroll-behavior:smooth}
 </div></div>
 <div class="ov" id="menu" role="dialog" aria-modal="true" aria-label="Menú"><div class="ovp mmenu">
 <div style="display:flex;justify-content:flex-end"><button type="button" class="cls" aria-label="Cerrar" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #163B3F;background:transparent;color:#163B3F;font-size:20px;cursor:pointer">×</button></div>
-<a href="/arrendamiento">Arrendamiento</a><a href="/investigacion">Investigación</a><a href="/comision">Comisión inmobiliaria</a><a href="/como-funciona">Cómo funciona</a><a href="/#cierre">Precios</a><a href="/quienes-somos">Quiénes somos</a><a href="/portal">Acceso inmobiliarias</a>
+<a href="/arrendamiento">Arrendamiento</a><a href="/investigacion">Investigación</a><a href="/comision">Inmobiliarias</a><a href="/como-funciona">Cómo funciona</a><a href="/quienes-somos">Quiénes somos</a><a href="/portal">Acceso inmobiliarias</a>
 <a href="#" data-cotizar style="border:0;margin-top:16px;text-align:center;background:#ED7F62;border-radius:999px">Cotizar</a>
 </div></div>
 <nav class="mbar" aria-label="Contacto rápido">
@@ -544,7 +501,7 @@ $$('#menu a[href^="#"]:not([data-cotizar])').forEach(function(a){a.addEventListe
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
 var toast=$('#toast'),tt;function say(t){toast.textContent=t;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},3600)}
 // Ligas: secciones, cotizar y páginas por construir
-var MAP={'ver todas las preguntas':'preguntas-frecuentes.html','ver el proceso completo':'como-funciona.html','arrendamiento':'arrendamiento.html','investigación':'investigacion.html','servicios':'index.html#servicios','comisión':'comision.html','cómo funciona':'index.html#proceso','precios':'#precio','ver precios':'#precio','preguntas frecuentes':'preguntas-frecuentes.html','quiénes somos':'quienes-somos.html'};
+var MAP={'ver todas las preguntas':'preguntas-frecuentes.html','ver el proceso completo':'como-funciona.html','arrendamiento':'arrendamiento.html','investigación':'investigacion.html','servicios':'index.html#servicios','inmobiliarias':'comision.html','quiénes somos':'quienes-somos.html','cómo funciona':'index.html#proceso','precios':'#precio','ver precios':'#precio','preguntas frecuentes':'preguntas-frecuentes.html','quiénes somos':'quienes-somos.html'};
 $$('a[href="#"]').forEach(function(a){
   var t=a.textContent.replace(/[→↻↑]/g,'').trim().toLowerCase();
   if(a.hasAttribute('data-form'))return;
@@ -591,7 +548,7 @@ function openQ(k){qs.forEach(function(q,i){var on=i===k;q.style.background=on?'#
   $('.qh',q).setAttribute('aria-expanded',on)})}
 var cur=0;qs.forEach(function(q,i){$('.qh',q).addEventListener('click',function(){cur=cur===i?-1:i;openQ(cur)})});openQ(0);
 // Cotizador
-var n=2,cn=$('#cn'),cd=$('#cd'),ct=$('#ct');
+var n=0,cn=$('#cn'),cd=$('#cd'),ct=$('#ct');
 function fmt(v){return '$'+v.toLocaleString('es-MX')}
 function upd(){cn.textContent=n;cd.textContent=n===0?'Convenio desde $4,200, sin investigación.':'Convenio desde $4,200 + '+n+' × $1,000 de investigación.';ct.textContent=fmt(4200+n*1000);ct.style.animation='none';void ct.offsetWidth;ct.style.animation=''}
 if(cn){$('#menos').addEventListener('click',function(){n=Math.max(0,n-1);upd()});$('#mas').addEventListener('click',function(){n=Math.min(5,n+1);upd()})}
@@ -640,9 +597,12 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-ck]'
 </script>
 <script>(function(){
 var vt=document.getElementById('vtc'),vtl=document.getElementById('vtl'),its=[].slice.call(document.querySelectorAll('#vtc > li'));
-function onS(){var r=vt.getBoundingClientRect(),mid=innerHeight*.55,h=Math.max(0,Math.min(r.height-72,mid-r.top-32));vtl.style.height=h+'px';vtl.style.left=(innerWidth<=760?21:31)+'px';
-its.forEach(function(li){li.classList.toggle('on',li.getBoundingClientRect().top+32<mid)})}
+function onS(){var r=vt.getBoundingClientRect(),mid=innerHeight*.55,h=Math.max(0,Math.min(r.height-54,mid-r.top-28));vtl.style.height=h+'px';vtl.style.left=(innerWidth<=760?21:27)+'px';
+its.forEach(function(li){li.classList.toggle('on',li.getBoundingClientRect().top+28<mid)})}
 addEventListener('scroll',onS,{passive:true});addEventListener('resize',onS);onS();
+var mls=[].slice.call(document.querySelectorAll('.mini li')),mf=document.querySelector('.mf');
+mls.forEach(function(li,i){li.addEventListener('mouseenter',function(){mls.forEach(function(x,k){x.classList.toggle('on',k<=i)});if(mf)mf.style.height=(i/(mls.length-1)*100)+'%'})});
+var mb=document.querySelector('.mini');if(mb)mb.addEventListener('mouseleave',function(){mls.forEach(function(x){x.classList.remove('on')});if(mf)mf.style.height='0'});
 })();</script>
 </body>
 </html>

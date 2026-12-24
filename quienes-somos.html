@@ -223,6 +223,14 @@ html{scroll-behavior:smooth}
 .of{transition:transform .25s,background .25s,border-color .25s}.of:hover{transform:translateY(-3px);background:#ED7F62!important;color:#163B3F!important;border-color:#ED7F62!important}
 @media (max-width:760px){.stk{position:static}.pa section{padding-left:20px!important;padding-right:20px!important;padding-top:80px!important;padding-bottom:80px!important}.pa .hero{padding-top:40px!important}}
 
+.prg{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.pr{grid-column:span 2;background:#fff;border-radius:20px;padding:20px 22px;display:flex;gap:14px;align-items:flex-start;transition:transform .3s,box-shadow .3s}
+.pr.p4,.pr.p5{grid-column:span 3}
+.pr:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(22,59,63,.12)}
+.pn{font-family:Fahkwang,serif;font-size:28px;font-weight:600;line-height:1;color:#B9533A;flex:none}
+.pr h3{margin:0 0 4px;font-family:Fahkwang,serif;font-size:20px;font-weight:600}.pr p{margin:0;font-size:14.5px;line-height:1.45}
+@media (max-width:760px){.prg{grid-template-columns:1fr 1fr;gap:10px}.pr,.pr.p4,.pr.p5{grid-column:span 1;flex-direction:column;gap:6px;padding:16px}.pr.p5{grid-column:span 2}.pn{font-size:22px}.pr h3{font-size:17px}.pr p{font-size:13px}
+ .qs-s{padding-top:56px!important;padding-bottom:56px!important}.cred{padding:18px!important;gap:14px!important}.cred .seal{width:48px;height:48px}}
 .pr{transition:transform .35s cubic-bezier(.2,.7,.2,1),background .35s,color .35s}.pr:hover{transform:translateY(-8px);background:#163B3F!important;color:#EDDED1!important}
 .pr:hover .pn{color:#ED7F62!important}
 .cred{position:relative;overflow:hidden}.cred::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.18),transparent);animation:shine 5s ease-in-out infinite}
@@ -261,9 +269,9 @@ html{scroll-behavior:smooth}
 <nav aria-label="Principal" class="dnav" style="flex: 1; display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; font-size: 15px; font-weight: 600">
 <a href="/arrendamiento" style="text-decoration: none">Arrendamiento</a>
 <a href="/investigacion" style="text-decoration: none">Investigación</a>
-<a href="/comision" style="text-decoration: none">Comisión</a>
+<a href="/comision" style="text-decoration: none">Inmobiliarias</a>
 <a href="/como-funciona" style="text-decoration: none">Cómo funciona</a>
-<a href="/#cierre" style="text-decoration: none">Precios</a>
+<a href="/quienes-somos" style="text-decoration: none">Quiénes somos</a>
 </nav>
 <a href="/portal" class="dnav portal" style="text-decoration: none; font-size: 15px; font-weight: 700; padding: 10px 18px; border: 1.5px solid rgba(237,222,209,.4); border-radius: 999px">Acceso inmobiliarias</a>
 <span style="display: flex; align-items: center; gap: 10px">
@@ -271,44 +279,36 @@ html{scroll-behavior:smooth}
 <a href="#" class="cta" style="text-decoration: none; background: #ED7F62; color: #163B3F; font-weight: 800; padding: 12px 22px; border-radius: 999px">Cotizar</a>
 </span>
 </header>
-<section class="hero" style="position: relative; max-width: 1100px; margin: 0 auto; padding: 48px 40px 110px">
+<section class="hero" style="position: relative; max-width: 1100px; margin: 0 auto; padding: 48px 40px 90px">
 <nav aria-label="Ruta" class="rv" style="font-size: 14px; font-weight: 600; opacity: .75; margin: 0 0 28px"><a href="/" style="text-decoration: none">Inicio</a> <span aria-hidden="true">/</span> <span aria-current="page">Quiénes somos</span></nav>
 <p class="rv" style="margin: 0 0 20px; display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; animation-delay: .1s"><span style="width: 8px; height: 8px; border-radius: 50%; background: #ED7F62"></span>Quiénes somos</p>
 <h1 style="margin: 0; font-family: Fahkwang, serif; font-weight: 600; font-size: clamp(40px, 5.2vw, 80px); line-height: 1.02; letter-spacing: -.025em; max-width: 1000px">
 <span class="rv" style="display: block; animation-delay: .2s">Detrás de cada operación</span>
 <span class="rv" style="display: block; animation-delay: .35s">hay personas que merecen <span style="font-style: italic; font-weight: 500; color: #ED7F62">certeza.</span></span></h1>
-<p class="rv" style="margin: 34px 0 0; max-width: 680px; font-size: 20px; line-height: 1.6; animation-delay: .55s">Por eso acompañamos a inmobiliarias, propietarios y desarrolladores desde antes de la firma: investigamos, redactamos el contrato y formalizamos un convenio de mediación preventivo que deja resuelto, desde hoy, qué pasa si mañana algo no se cumple.</p>
+<p class="rv" style="margin: 34px 0 0; max-width: 680px; font-size: 20px; line-height: 1.6; animation-delay: .55s">Por eso acompañamos a inmobiliarias, propietarios y desarrolladores desde antes de la firma.</p>
 </section>
 </div>
 
 <div style="font-family: Manrope, system-ui, sans-serif; color: #163B3F; background: #EDDED1">
-<section style="max-width: 1200px; margin: 0 auto; padding: 120px 40px">
-<p class="sr" style="margin: 0 0 24px; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase"><span style="width: 40px; height: 2px; background: #163B3F"></span>01 · Cómo trabajamos</p>
-<h2 class="sr" style="margin: 0 0 24px; font-family: Fahkwang, serif; font-weight: 600; font-size: clamp(36px, 5vw, 66px); line-height: 1.05; letter-spacing: -.02em; max-width: 900px; animation-delay: .1s">Cinco principios que <span class="hl" style="font-style: italic; font-weight: 500">no se negocian.</span></h2>
-<p class="sr" style="margin: 0 0 44px; font-size: 19px; line-height: 1.55; max-width: 640px; animation-delay: .2s">Los de la Ley General de Mecanismos Alternativos de Solución de Controversias, dichos en simple.</p>
-<div style="display: flex; gap: 14px; flex-wrap: wrap"><article class="pr sr" style="animation-delay: 0.10s; flex: 1 1 200px; background: #fff; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<span class="pn" style="font-family: Fahkwang, serif; font-size: 40px; font-weight: 600; line-height: 1; color: #B9533A">01</span>
-<h3 style="margin: 8px 0 0; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Voluntariedad</h3><p style="margin: 0; font-size: 15px; line-height: 1.55">Nadie firma obligado. Cada parte entiende lo que firma.</p></article><article class="pr sr" style="animation-delay: 0.18s; flex: 1 1 200px; background: #fff; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<span class="pn" style="font-family: Fahkwang, serif; font-size: 40px; font-weight: 600; line-height: 1; color: #B9533A">02</span>
-<h3 style="margin: 8px 0 0; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Imparcialidad</h3><p style="margin: 0; font-size: 15px; line-height: 1.55">La Persona Facilitadora no representa a ninguna de las partes.</p></article><article class="pr sr" style="animation-delay: 0.26s; flex: 1 1 200px; background: #fff; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<span class="pn" style="font-family: Fahkwang, serif; font-size: 40px; font-weight: 600; line-height: 1; color: #B9533A">03</span>
-<h3 style="margin: 8px 0 0; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Confidencialidad</h3><p style="margin: 0; font-size: 15px; line-height: 1.55">Lo que se dice en sesión se queda en sesión.</p></article><article class="pr sr" style="animation-delay: 0.34s; flex: 1 1 200px; background: #fff; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<span class="pn" style="font-family: Fahkwang, serif; font-size: 40px; font-weight: 600; line-height: 1; color: #B9533A">04</span>
-<h3 style="margin: 8px 0 0; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Legalidad</h3><p style="margin: 0; font-size: 15px; line-height: 1.55">Cada convenio se redacta para que la autoridad lo revise y lo sancione.</p></article><article class="pr sr" style="animation-delay: 0.42s; flex: 1 1 200px; background: #fff; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<span class="pn" style="font-family: Fahkwang, serif; font-size: 40px; font-weight: 600; line-height: 1; color: #B9533A">05</span>
-<h3 style="margin: 8px 0 0; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Claridad</h3><p style="margin: 0; font-size: 15px; line-height: 1.55">Acuerdos escritos para que cualquiera los entienda y se puedan cumplir.</p></article></div>
+<section class="qs-s" style="max-width: 1100px; margin: 0 auto; padding: 90px 40px">
+<p class="sr" style="margin: 0 0 24px; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase"><span style="width: 40px; height: 2px; background: #163B3F"></span>01 · Qué es Certia</p>
+<h2 class="sr" style="margin: 0 0 24px; font-family: Fahkwang, serif; font-weight: 600; font-size: clamp(36px, 5vw, 66px); line-height: 1.05; letter-spacing: -.02em; max-width: 900px; animation-delay: .1s">Justicia alternativa <span class="hl" style="font-style: italic; font-weight: 500">para operaciones inmobiliarias.</span></h2>
+<p class="sr" style="margin: 0 0 48px; font-size: 19px; line-height: 1.55; max-width: 700px; animation-delay: .2s">Certia es una marca de servicios de justicia alternativa en Querétaro y Jalisco. Investigamos a quien va a firmar, redactamos el contrato y formalizamos convenios de mediación preventivos ante Persona Facilitadora certificada.</p>
+<h3 class="sr" style="margin: 0 0 18px; font-family: Fahkwang, serif; font-size: 26px; font-weight: 600; animation-delay: .25s">Cinco principios que no se negocian</h3>
+<div class="prg"><article class="pr sr p1" style="animation-delay: 0.10s"><span class="pn">01</span><div><h3>Voluntariedad</h3><p>Nadie firma obligado. Cada parte entiende lo que firma.</p></div></article><article class="pr sr p2" style="animation-delay: 0.16s"><span class="pn">02</span><div><h3>Imparcialidad</h3><p>La Persona Facilitadora no representa a ninguna de las partes.</p></div></article><article class="pr sr p3" style="animation-delay: 0.22s"><span class="pn">03</span><div><h3>Confidencialidad</h3><p>Lo que se dice en sesión se queda en sesión.</p></div></article><article class="pr sr p4" style="animation-delay: 0.28s"><span class="pn">04</span><div><h3>Legalidad</h3><p>Cada convenio se redacta para que la autoridad lo revise y lo sancione.</p></div></article><article class="pr sr p5" style="animation-delay: 0.34s"><span class="pn">05</span><div><h3>Claridad</h3><p>Acuerdos escritos para que cualquiera los entienda y se puedan cumplir.</p></div></article></div>
 </section>
 </div>
 
 <div id="facilitador" style="font-family: Manrope, system-ui, sans-serif; color: #EDDED1; background: #163B3F">
-<section style="max-width: 1200px; margin: 0 auto; padding: 120px 40px">
-<p class="sr" style="margin: 0 0 24px; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase"><span style="width: 40px; height: 2px; background: #ED7F62"></span>02 · Persona Facilitadora</p>
+<section class="qs-s" style="max-width: 1200px; margin: 0 auto; padding: 90px 40px">
+<p class="sr" style="margin: 0 0 24px; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase"><span style="width: 40px; height: 2px; background: #ED7F62"></span>02 · Nuestro equipo</p>
+<p class="sr" style="margin: -8px 0 22px; font-size: 15px; font-weight: 700; opacity: .85">Personas facilitadoras afiliadas a Certia</p>
 <div style="display: flex; gap: 56px; flex-wrap: wrap; align-items: flex-start">
 <div style="flex: 1.2 1 480px; min-width: 0">
 <h2 class="sr" style="margin: 0 0 24px; font-family: Fahkwang, serif; font-weight: 600; font-size: clamp(36px, 5vw, 66px); line-height: 1.05; letter-spacing: -.02em; animation-delay: .1s">Lic. Bernardo <span style="font-style: italic; font-weight: 500; color: #ED7F62">Perera Calzada.</span></h2>
-<p class="sr" style="margin: 0 0 22px; font-size: 14px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; opacity: .8; animation-delay: .15s">Licenciado en Derecho · Persona Facilitadora privada certificada</p>
-<p class="sr" style="margin: 0 0 18px; font-size: 18px; line-height: 1.65; animation-delay: .2s">Abogado con práctica en derecho contractual, corporativo e inmobiliario, y Persona Facilitadora privada certificada en negociación, mediación y conciliación en materias civil, familiar y mercantil.</p>
-<p class="sr" style="margin: 0; font-size: 18px; line-height: 1.65; animation-delay: .25s">Su experiencia como socio de una desarrolladora inmobiliaria le permite comprender los intereses del arrendador y del arrendatario en la operación, la renovación y la terminación de un arrendamiento.</p>
+<p class="sr" style="margin: 0 0 22px; font-size: 14px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; opacity: .8; animation-delay: .15s">Persona Facilitadora privada certificada</p>
+<p class="sr" style="margin: 0 0 18px; font-size: 18px; line-height: 1.65; animation-delay: .2s">Socio director de Certia y socio de <a href="https://lopc.com.mx" target="_blank" rel="noopener" style="color: #ED7F62; font-weight: 800">Lara Oliver Perera Calzada Abogados</a>. Con experiencia en mediación y conciliación y en arbitraje comercial.</p>
+<p class="sr" style="margin: 0; font-size: 18px; line-height: 1.65; animation-delay: .25s">Doctor en Derecho, con maestrías en Derecho Fiscal y en Derecho Notarial, y Diplomado en Arbitraje de la International Chamber of Commerce (ICC).</p>
 </div>
 <div class="bpc sr" style="animation-delay: .3s; flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
 <div class="cred sr" style="flex: 0 0 auto; border-radius: 24px; padding: 28px; background: rgba(237,222,209,.06); border: 1px solid rgba(237,222,209,.18); display: flex; gap: 20px; align-items: flex-start">
@@ -325,63 +325,6 @@ html{scroll-behavior:smooth}
 <p style="margin: 4px 0 0; font-size: 14px; opacity: .85">Vigente hasta el 9 de julio de 2031</p></div></div>
 </div>
 </div>
-</section>
-</div>
-
-<div style="font-family: Manrope, system-ui, sans-serif; color: #163B3F; background: #fff">
-<section style="max-width: 1000px; margin: 0 auto; padding: 120px 40px">
-<p class="sr" style="margin: 0 0 24px; display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase"><span style="width: 40px; height: 2px; background: #163B3F"></span>03 · Trayectoria</p>
-<h2 class="sr" style="margin: 0 0 24px; font-family: Fahkwang, serif; font-weight: 600; font-size: clamp(36px, 5vw, 66px); line-height: 1.05; letter-spacing: -.02em; animation-delay: .1s">Derecho, inmuebles <span class="hl" style="font-style: italic; font-weight: 500">y mediación.</span></h2>
-<div class="sr" role="tablist" aria-label="Trayectoria" style="animation-delay: .2s; display: flex; gap: 10px; flex-wrap: wrap; margin: 36px 0 36px"><button type="button" role="tab" class="tq" id="tq0" aria-controls="pq0" aria-selected="true" style="border: 1.5px solid #163B3F; background: transparent; color: #163B3F; font: inherit; font-weight: 800; font-size: 16px; padding: 12px 22px; border-radius: 999px; cursor: pointer">Experiencia</button><button type="button" role="tab" class="tq" id="tq1" aria-controls="pq1" aria-selected="false" style="border: 1.5px solid #163B3F; background: transparent; color: #163B3F; font: inherit; font-weight: 800; font-size: 16px; padding: 12px 22px; border-radius: 999px; cursor: pointer">Formación</button><button type="button" role="tab" class="tq" id="tq2" aria-controls="pq2" aria-selected="false" style="border: 1.5px solid #163B3F; background: transparent; color: #163B3F; font: inherit; font-weight: 800; font-size: 16px; padding: 12px 22px; border-radius: 999px; cursor: pointer">Docencia</button></div>
-<ul role="tabpanel" id="pq0" aria-labelledby="tq0" class="tl2"  style="list-style: none; margin: 0; padding: 0; position: relative"><span aria-hidden="true" style="position: absolute; left: 7px; top: 10px; bottom: 36px; width: 2px; background: rgba(22,59,63,.15)"></span><li style="animation-delay: 0.00s; position: relative; padding: 0 0 30px 40px">
-<span class="tdot" aria-hidden="true" style="position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #163B3F; box-shadow: 0 0 0 5px #fff"></span>
-<h3 style="margin: 0 0 4px; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Certia</h3>
-<p style="margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #8A5A4A">Querétaro y Jalisco</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; max-width: 720px">Socio y director. Servicios de justicia alternativa especializados en arrendamiento: investigación de personas, contratos, convenios preventivos y mediación entre arrendadores y arrendatarios.</p></li><li style="animation-delay: 0.08s; position: relative; padding: 0 0 30px 40px">
-<span class="tdot" aria-hidden="true" style="position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #163B3F; box-shadow: 0 0 0 5px #fff"></span>
-<h3 style="margin: 0 0 4px; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Lara Oliver Perera Calzada, Abogados</h3>
-<p style="margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #8A5A4A">Querétaro, Ciudad de México y Jalisco</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; max-width: 720px">Socio. A su cargo las materias corporativa, contractual, notarial y de propiedad intelectual.</p></li><li style="animation-delay: 0.16s; position: relative; padding: 0 0 30px 40px">
-<span class="tdot" aria-hidden="true" style="position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #163B3F; box-shadow: 0 0 0 5px #fff"></span>
-<h3 style="margin: 0 0 4px; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Zentral Living</h3>
-<p style="margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #8A5A4A">Querétaro y Jalisco</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; max-width: 720px">Socio de una desarrolladora inmobiliaria dedicada a la planeación y creación de proyectos urbanos de vivienda.</p></li><li style="animation-delay: 0.24s; position: relative; padding: 0 0 30px 40px">
-<span class="tdot" aria-hidden="true" style="position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #163B3F; box-shadow: 0 0 0 5px #fff"></span>
-<h3 style="margin: 0 0 4px; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Mediación y conciliación</h3>
-
-<p style="margin: 0; font-size: 16px; line-height: 1.6; max-width: 720px">Amplia experiencia como abogado de parte y como Persona Facilitadora titular del procedimiento, incluidos asuntos de arrendamiento, entre socios y familiares.</p></li><li style="animation-delay: 0.32s; position: relative; padding: 0 0 30px 40px">
-<span class="tdot" aria-hidden="true" style="position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #163B3F; box-shadow: 0 0 0 5px #fff"></span>
-<h3 style="margin: 0 0 4px; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Arbitraje comercial</h3>
-
-<p style="margin: 0; font-size: 16px; line-height: 1.6; max-width: 720px">Representación de partes en arbitrajes sobre cuestiones contractuales y de inversión.</p></li></ul><ul role="tabpanel" id="pq1" aria-labelledby="tq1" class="tl2" hidden style="list-style: none; margin: 0; padding: 0; position: relative"><span aria-hidden="true" style="position: absolute; left: 7px; top: 10px; bottom: 36px; width: 2px; background: rgba(22,59,63,.15)"></span><li style="animation-delay: 0.00s; position: relative; padding: 0 0 30px 40px">
-<span class="tdot" aria-hidden="true" style="position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #163B3F; box-shadow: 0 0 0 5px #fff"></span>
-<h3 style="margin: 0 0 4px; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Licenciatura en Derecho</h3>
-<p style="margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #8A5A4A">Universidad Anáhuac Querétaro</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; max-width: 720px">Y Diplomado en Contratos civiles, mercantiles, internacionales y atípicos.</p></li><li style="animation-delay: 0.08s; position: relative; padding: 0 0 30px 40px">
-<span class="tdot" aria-hidden="true" style="position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #163B3F; box-shadow: 0 0 0 5px #fff"></span>
-<h3 style="margin: 0 0 4px; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Doctorado en Derecho</h3>
-<p style="margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #8A5A4A">Universidad Anáhuac Querétaro</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; max-width: 720px">En proceso de titulación.</p></li><li style="animation-delay: 0.16s; position: relative; padding: 0 0 30px 40px">
-<span class="tdot" aria-hidden="true" style="position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #163B3F; box-shadow: 0 0 0 5px #fff"></span>
-<h3 style="margin: 0 0 4px; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Maestrías</h3>
-<p style="margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #8A5A4A">Anáhuac Querétaro · Instituto Jurídica · Universidad Humanitas</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; max-width: 720px">Administración Pública; Derecho Notarial (en proceso de titulación); Derecho Fiscal.</p></li><li style="animation-delay: 0.24s; position: relative; padding: 0 0 30px 40px">
-<span class="tdot" aria-hidden="true" style="position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #163B3F; box-shadow: 0 0 0 5px #fff"></span>
-<h3 style="margin: 0 0 4px; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Diplomado en Arbitraje</h3>
-<p style="margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #8A5A4A">International Chamber of Commerce (ICC)</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; max-width: 720px">En colaboración con el Poder Judicial del Estado de Querétaro.</p></li><li style="animation-delay: 0.32s; position: relative; padding: 0 0 30px 40px">
-<span class="tdot" aria-hidden="true" style="position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #163B3F; box-shadow: 0 0 0 5px #fff"></span>
-<h3 style="margin: 0 0 4px; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Mecanismos alternativos</h3>
-<p style="margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #8A5A4A">Instituto de Estudios Superiores y Posgrados, Jalisco · CEMC</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; max-width: 720px">Diplomado en Métodos Alternos de Solución de Conflictos (2023), actualización en la Ley General de MASC (2025) y Diplomado en Negociación Colaborativa (2026).</p></li></ul><ul role="tabpanel" id="pq2" aria-labelledby="tq2" class="tl2" hidden style="list-style: none; margin: 0; padding: 0; position: relative"><span aria-hidden="true" style="position: absolute; left: 7px; top: 10px; bottom: 36px; width: 2px; background: rgba(22,59,63,.15)"></span><li style="animation-delay: 0.00s; position: relative; padding: 0 0 30px 40px">
-<span class="tdot" aria-hidden="true" style="position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #163B3F; box-shadow: 0 0 0 5px #fff"></span>
-<h3 style="margin: 0 0 4px; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Universidad Anáhuac Querétaro</h3>
-<p style="margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #8A5A4A">Profesor</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; max-width: 720px">Derecho Empresarial, Derecho y Empresa, Contratos Internacionales y Formas de Pago, y Sostenibilidad Empresarial (Maestría en Liderazgo). Reconocimiento a la excelencia docente (2019).</p></li><li style="animation-delay: 0.08s; position: relative; padding: 0 0 30px 40px">
-<span class="tdot" aria-hidden="true" style="position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: #163B3F; box-shadow: 0 0 0 5px #fff"></span>
-<h3 style="margin: 0 0 4px; font-family: Fahkwang, serif; font-size: 24px; font-weight: 600">Idiomas</h3>
-
-<p style="margin: 0; font-size: 16px; line-height: 1.6; max-width: 720px">Español (nativo) e inglés (avanzado).</p></li></ul>
 </section>
 </div>
 
@@ -468,7 +411,7 @@ html{scroll-behavior:smooth}
 </div></div>
 <div class="ov" id="menu" role="dialog" aria-modal="true" aria-label="Menú"><div class="ovp mmenu">
 <div style="display:flex;justify-content:flex-end"><button type="button" class="cls" aria-label="Cerrar" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #163B3F;background:transparent;color:#163B3F;font-size:20px;cursor:pointer">×</button></div>
-<a href="/arrendamiento">Arrendamiento</a><a href="/investigacion">Investigación</a><a href="/comision">Comisión inmobiliaria</a><a href="/como-funciona">Cómo funciona</a><a href="/#cierre">Precios</a><a href="/quienes-somos">Quiénes somos</a><a href="/portal">Acceso inmobiliarias</a>
+<a href="/arrendamiento">Arrendamiento</a><a href="/investigacion">Investigación</a><a href="/comision">Inmobiliarias</a><a href="/como-funciona">Cómo funciona</a><a href="/quienes-somos">Quiénes somos</a><a href="/portal">Acceso inmobiliarias</a>
 <a href="#" data-cotizar style="border:0;margin-top:16px;text-align:center;background:#ED7F62;border-radius:999px">Cotizar</a>
 </div></div>
 <nav class="mbar" aria-label="Contacto rápido">
@@ -520,7 +463,7 @@ $$('#menu a[href^="#"]:not([data-cotizar])').forEach(function(a){a.addEventListe
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
 var toast=$('#toast'),tt;function say(t){toast.textContent=t;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},3600)}
 // Ligas: secciones, cotizar y páginas por construir
-var MAP={'ver todas las preguntas':'preguntas-frecuentes.html','ver el proceso completo':'como-funciona.html','arrendamiento':'arrendamiento.html','investigación':'investigacion.html','servicios':'index.html#servicios','comisión':'comision.html','cómo funciona':'index.html#proceso','precios':'#precio','ver precios':'#precio','preguntas frecuentes':'preguntas-frecuentes.html','quiénes somos':'quienes-somos.html'};
+var MAP={'ver todas las preguntas':'preguntas-frecuentes.html','ver el proceso completo':'como-funciona.html','arrendamiento':'arrendamiento.html','investigación':'investigacion.html','servicios':'index.html#servicios','inmobiliarias':'comision.html','quiénes somos':'quienes-somos.html','cómo funciona':'index.html#proceso','precios':'#precio','ver precios':'#precio','preguntas frecuentes':'preguntas-frecuentes.html','quiénes somos':'quienes-somos.html'};
 $$('a[href="#"]').forEach(function(a){
   var t=a.textContent.replace(/[→↻↑]/g,'').trim().toLowerCase();
   if(a.hasAttribute('data-form'))return;
@@ -567,7 +510,7 @@ function openQ(k){qs.forEach(function(q,i){var on=i===k;q.style.background=on?'#
   $('.qh',q).setAttribute('aria-expanded',on)})}
 var cur=0;qs.forEach(function(q,i){$('.qh',q).addEventListener('click',function(){cur=cur===i?-1:i;openQ(cur)})});openQ(0);
 // Cotizador
-var n=2,cn=$('#cn'),cd=$('#cd'),ct=$('#ct');
+var n=0,cn=$('#cn'),cd=$('#cd'),ct=$('#ct');
 function fmt(v){return '$'+v.toLocaleString('es-MX')}
 function upd(){cn.textContent=n;cd.textContent=n===0?'Convenio desde $4,200, sin investigación.':'Convenio desde $4,200 + '+n+' × $1,000 de investigación.';ct.textContent=fmt(4200+n*1000);ct.style.animation='none';void ct.offsetWidth;ct.style.animation=''}
 if(cn){$('#menos').addEventListener('click',function(){n=Math.max(0,n-1);upd()});$('#mas').addEventListener('click',function(){n=Math.min(5,n+1);upd()})}
